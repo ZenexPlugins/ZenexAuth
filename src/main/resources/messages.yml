@@ -1,0 +1,77 @@
+# =====================================================
+# ZenexAuth - Сообщения
+# =====================================================
+
+messages:
+  # === РЕГИСТРАЦИЯ ===
+  register-usage: "&cИспользование: &e/register <пароль> <повтор_пароля>"
+  register-success: "&a✅ Вы успешно зарегистрированы!"
+  register-already: "&c❌ Вы уже зарегистрированы!"
+  register-password-short: "&c❌ Пароль слишком короткий! Минимум {min} символов"
+  register-password-long: "&c❌ Пароль слишком длинный! Максимум {max} символов"
+  register-password-no-digit: "&c❌ Пароль должен содержать хотя бы одну цифру!"
+  register-password-no-uppercase: "&c❌ Пароль должен содержать хотя бы одну заглавную букву!"
+  register-password-blacklisted: "&c❌ Этот пароль слишком простой! Придумайте более сложный"
+  register-password-mismatch: "&c❌ Пароли не совпадают!"
+  register-max-accounts: "&c❌ С вашего IP уже зарегистрировано максимальное количество аккаунтов!"
+  register-enter: "&e🔐 Введите пароль для регистрации (/register <пароль> <повтор>)"
+  
+  # === ВХОД ===
+  login-usage: "&cИспользование: &e/login <пароль>"
+  login-success: "&a✅ Добро пожаловать, {player}!"
+  login-failed: "&c❌ Неверный пароль! Осталось попыток: {attempts}"
+  login-blocked: "&c❌ Вы заблокированы на {time} секунд!"
+  login-timeout: "&c❌ Время на вход истекло!"
+  login-already: "&a✅ Вы уже вошли!"
+  login-enter: "&e🔐 Введите пароль для входа (/login <пароль>)"
+  
+  # === СМЕНА ПАРОЛЯ ===
+  changepassword-usage: "&cИспользование: &e/changepassword <старый_пароль> <новый_пароль>"
+  changepassword-success: "&a✅ Пароль успешно изменён!"
+  changepassword-wrong: "&c❌ Неверный старый пароль!"
+  
+  # === СЕССИИ ===
+  session-restored: "&a✅ Сессия восстановлена! Добро пожаловать, {player}!"
+  session-expired: "&c❌ Сессия истекла! Введите пароль (/login <пароль>)"
+  
+  # === НАПОМИНАНИЯ ===
+  reminder: "&e🔐 Пожалуйста, войдите или зарегистрируйтесь!"
+  reminder-register: "&e🔐 Вы не зарегистрированы! Используйте &6/register <пароль> <повтор>"
+  reminder-login: "&e🔐 Войдите в аккаунт! Используйте &6/login <пароль>"
+  
+  # === БОССБАР ===
+  bossbar-timeout: "&c❌ Время на авторизацию истекло! Перезайдите на сервер"
+  
+  # === ОШИБКИ ===
+  error-player-only: "&c❌ Только игроки могут использовать эту команду!"
+  error-no-permission: "&c❌ У вас нет прав!"
+  error-invalid-command: "&c❌ Неизвестная команда!"
+  error-not-registered: "&c❌ Вы не зарегистрированы! Используйте &e/register"
+  error-already-logged-in: "&a✅ Вы уже вошли!"
+  error-not-logged-in: "&c❌ Вы не вошли в аккаунт!"
+  error-blocked-command: "&c❌ Вы не можете использовать команды до авторизации!"
+  error-frozen: "&c❌ Вы не можете двигаться до авторизации!"
+  error-timeout: "&c❌ Время вышло! Перезайдите на сервер"
+  
+  # === АДМИНИСТРАТОР ===
+  admin-usage: "&cИспользование: &e/za <reload|reset|info|setpassword|unregister|list|purge>"
+  admin-reload: "&a✅ Конфигурация перезагружена!"
+  admin-reset: "&a✅ Аккаунт {player} сброшен!"
+  admin-reset-usage: "&cИспользование: &e/za reset <игрок>"
+  admin-setpassword: "&a✅ Пароль {player} изменён!"
+  admin-setpassword-usage: "&cИспользование: &e/za setpassword <игрок> <пароль>"
+  admin-unregister: "&a✅ Аккаунт {player} удалён!"
+  admin-unregister-usage: "&cИспользование: &e/za unregister <игрок>"
+  admin-player-not-found: "&c❌ Игрок не найден!"
+  admin-list: "&6=== Зарегистрированные игроки ({count}) ==="
+  admin-list-entry: "&e{player} &7- &e{links} &7привязок, последний вход: {time}"
+  admin-info: "&6=== Информация о {player} ==="
+  admin-info-registered: "&7Зарегистрирован: &aДа"
+  admin-info-ip: "&7IP: &e{ip}"
+  admin-info-links: "&7Привязки: &e{links}"
+  admin-purge: "&a✅ Неактивные аккаунты удалены!"
+  
+  # === УВЕДОМЛЕНИЯ ===
+  notification-login: "&e🔐 {player} вошёл в аккаунт"
+  notification-register: "&e📝 Новый игрок {player} зарегистрировался"
+  notification-timeout: "&c❌ {player} не прошёл авторизацию и был кикнут"

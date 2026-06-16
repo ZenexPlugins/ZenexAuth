@@ -1,0 +1,125 @@
+# =====================================================
+# ZenexAuth - Конфигурация
+# =====================================================
+# Версия: 1.0.0
+# Автор: ZenexPlugins
+# =====================================================
+
+# Основные настройки
+force-registration: true
+login-timeout: 60
+max-accounts-per-ip: 3
+
+# =====================================================
+# СЕССИИ
+# =====================================================
+sessions:
+  enabled: true
+  duration-hours: 6
+  ip-based: true
+  save-between-restarts: true
+
+# =====================================================
+# ЗАЩИТА ПРИ ВХОДЕ
+# =====================================================
+protection:
+  blindness: true
+  invulnerability: true
+  freeze: true
+  block-commands: true
+  block-interactions: true
+  block-chat: false
+
+# =====================================================
+# НАПОМИНАНИЯ
+# =====================================================
+reminders:
+  interval: 5
+  message: "&e🔐 Пожалуйста, войдите или зарегистрируйтесь!"
+  register-message: "&e🔐 Вы не зарегистрированы! Используйте &6/register <пароль> <повтор>"
+  login-message: "&e🔐 Войдите в аккаунт! Используйте &6/login <пароль>"
+
+# =====================================================
+# БОССБАР
+# =====================================================
+bossbar:
+  enabled: true
+  color: RED
+  style: SOLID
+  message: "&c&l⏳ &eОсталось времени: &f{time} &c&l⏳"
+  timeout: 60
+
+# =====================================================
+# ЗАЩИТА ПАРОЛЕЙ
+# =====================================================
+password-protection:
+  min-length: 6
+  max-length: 32
+  require-digits: true
+  require-uppercase: true
+  require-special: false
+  blacklisted-passwords:
+    - "password"
+    - "123456"
+    - "qwerty"
+    - "admin"
+    - "letmein"
+    - "welcome"
+    - "monkey"
+    - "dragon"
+    - "master"
+    - "sunshine"
+    - "password123"
+    - "123456789"
+    - "qwerty123"
+    - "12345678"
+    - "111111"
+    - "123123"
+    - "abc123"
+
+# =====================================================
+# БАЗА ДАННЫХ
+# =====================================================
+database:
+  type: sqlite
+  sqlite:
+    file: "ZenexAuth.db"
+  mysql:
+    host: localhost
+    port: 3306
+    database: zenexauth
+    username: root
+    password: ""
+
+# =====================================================
+# ЛОГГИРОВАНИЕ
+# =====================================================
+logging:
+  enabled: true
+  console: true
+  file: true
+  database: true
+  discord-webhook: ""
+  telegram-bot: ""
+
+# =====================================================
+# ПРИВЯЗКИ
+# =====================================================
+links:
+  telegram:
+    enabled: false
+    bot-token: ""
+  discord:
+    enabled: false
+    bot-token: ""
+  vk:
+    enabled: false
+    bot-token: ""
+    group-id: 0
+
+# =====================================================
+# РАЗНОЕ
+# =====================================================
+update-checker: true
+debug: false
+metrics: true

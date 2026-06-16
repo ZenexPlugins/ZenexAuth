@@ -1,0 +1,14 @@
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/ProtectionManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/listeners/AuthListener.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/DatabaseManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/RegistrationManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/ZenexAuth.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/SessionManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/MessageManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/commands/LoginCommand.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/ReminderManager.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/commands/RegisterCommand.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/commands/ChangePasswordCommand.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/utils/PasswordValidator.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/commands/AdminCommand.java
+/storage/emulated/0/plugins/ZenexAuth/src/main/java/com/zenex/auth/managers/BossBarManager.java

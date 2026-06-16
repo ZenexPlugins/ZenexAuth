@@ -1,0 +1,42 @@
+name: ZenexAuth
+version: 1.0.0
+api-version: 1.21
+main: com.zenex.auth.ZenexAuth
+author: ZenexPlugins
+description: 🔐 Система авторизации с сессиями и защитой
+
+commands:
+  register:
+    description: Регистрация на сервере
+    usage: /register <пароль> <повтор>
+    aliases: [reg, рег, зарега]
+  
+  login:
+    description: Вход на сервер
+    usage: /login <пароль>
+    aliases: [l, войти, вход]
+  
+  changepassword:
+    description: Смена пароля
+    usage: /changepassword <старый> <новый>
+    aliases: [changepass, сменапароля]
+  
+  za:
+    description: Административные команды ZenexAuth
+    usage: /za <reload|reset|info|setpassword|unregister|list|purge>
+    permission: zenexauth.admin
+    aliases: [zenexauth, zadmin]
+
+permissions:
+  zenexauth.admin:
+    description: Административные права
+    default: op
+  zenexauth.use:
+    description: Право использовать команды
+    default: true
+  zenexauth.bypass:
+    description: Обход авторизации
+    default: op
+  zenexauth.seevl:
+    description: Видеть уровень нарушения
+    default: op
